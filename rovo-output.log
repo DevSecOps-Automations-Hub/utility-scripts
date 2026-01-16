@@ -1,0 +1,8 @@
+
+Warning: Input is not a terminal (fd=0).
+
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ Error handling beta customer site selection:                                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Failed to start Rovo Dev CLI: 
+✗ Error: failed to execute the command
